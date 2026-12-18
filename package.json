@@ -17,8 +17,8 @@
     "src"
   ],
   "scripts": {
-    "lint": "biome check src test package.json tsconfig.json biome.json",
-    "format": "biome format --write src test package.json tsconfig.json biome.json",
+    "lint": "biome check .",
+    "format": "biome format --write .",
     "test": "bun test",
     "typecheck": "bun check"
   },
@@ -26,7 +26,7 @@
     "@opencode-ai/plugin": ">=1.4.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
+    "@biomejs/biome": "^2.6.11",
     "@opencode-ai/plugin": "1.4.3",
     "@types/bun": "latest",
     "typescript": "^7.1.2"
