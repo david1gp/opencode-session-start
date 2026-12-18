@@ -84,8 +84,8 @@ root-level `opencode.json` or `opencode.jsonc`. Keep every existing plugin entry
   "$schema": "https://opencode.ai/config.json",
   "plugin": [
     // Existing plugin entries remain here.
-    "opencode-session-start",
-  ],
+    "opencode-session-start"
+  ]
 }
 ```
 
@@ -101,10 +101,10 @@ The CLI also adds a string entry. To set options, replace only this plugin's str
       {
         "enabled": true,
         "verbosity": "normal",
-        "injectOutputToAgentSession": false,
-      },
-    ],
-  ],
+        "injectOutputToAgentSession": false
+      }
+    ]
+  ]
 }
 ```
 
