@@ -29,7 +29,7 @@
     "@biomejs/biome": "^2.6.4",
     "@opencode-ai/plugin": "1.4.3",
     "@types/bun": "latest",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "keywords": [
     "opencode",
